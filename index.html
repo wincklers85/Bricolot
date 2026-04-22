@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BricoLot 777 & Litterio Motors</title>
+  <meta name="description" content="Sito parodia interattivo BricoLot 777 e Litterio Motors: prodotti improbabili, auto leggendarie e televendita anni 2000." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="site-header">
+    <div class="brand-wrap">
+      <div class="brand">Brico<span>Lot</span><small>777</small></div>
+      <div class="subbrand">+ Litterio Motors</div>
+    </div>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#prodotti">Prodotti</a>
+      <a href="#motors">Motors</a>
+      <a href="#manifesto">Manifesto</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <button id="themeBtn" class="ghost-btn">Modalità Turbo</button>
+  </header>
+
+  <main>
+    <section id="hero" class="hero section">
+      <div class="hero-copy">
+        <p class="eyebrow">Sito ufficialissimo* (*forse no)</p>
+        <h1>Tutto quello che non sapevi di volere.<br><span>Adesso lo vuoi.</span></h1>
+        <p class="lead">Benvenuto nel mondo <strong>BricoLot 777</strong>: prodotti assurdi ma irresistibili, televendita permanente, e un intero reparto auto chiamato <strong>Litterio Motors</strong>. Tutto interattivo. Tutto esagerato. Tutto bellissimo.</p>
+        <div class="hero-actions">
+          <a class="cta primary" href="#prodotti">Esplora il catalogo</a>
+          <a class="cta secondary" href="#motors">Guarda le auto</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>777+</strong><span>idee discutibili</span></div>
+          <div><strong>3</strong><span>livelli di follia</span></div>
+          <div><strong>24/7</strong><span>assistenza vibrante</span></div>
+        </div>
+      </div>
+      <div class="hero-visual card tilt">
+        <img src="assets/televendita.png" alt="Poster televendita BricoLot" />
+        <div class="floating-badge">NOVITÀ ASSURDE</div>
+      </div>
+    </section>
+
+    <section class="section marquee-wrap">
+      <div class="marquee">
+        <span>BRICOLOT 777</span>
+        <span>TUTTO VIBRA, TUTTO FUNZIONA*</span>
+        <span>LITTERIO MOTORS</span>
+        <span>LM777</span>
+        <span>CALESSE 777</span>
+        <span>LA TAZZA DEL SUCCESSO</span>
+        <span>SUPPORTO ENERGIA 777</span>
+      </div>
+    </section>
+
+    <section id="prodotti" class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Catalogo completo</p>
+          <h2>Prodotti BricoLot 777</h2>
+        </div>
+        <div class="catalog-controls">
+          <input id="searchInput" type="search" placeholder="Cerca: banana, tazza, vibra, cuscino..." />
+          <select id="categoryFilter">
+            <option value="all">Tutte le categorie</option>
+            <option value="casa">Casa</option>
+            <option value="comfort">Comfort</option>
+            <option value="food">Food</option>
+            <option value="gadgets">Gadgets</option>
+            <option value="lavoro">Lavoro</option>
+            <option value="collezione">Collezione 777</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="productGrid" class="product-grid"></div>
+    </section>
+
+    <section class="section gallery-section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Prove fotografiche molto serie</p>
+          <h2>Galleria ufficiale del caos</h2>
+        </div>
+      </div>
+      <div class="gallery-grid">
+        <figure class="card large"><img src="assets/catalogo777.png" alt="Catalogo 777" /><figcaption>777 Collection Magazine</figcaption></figure>
+        <figure class="card"><img src="assets/ecoshop.png" alt="Eco sexy shop 777" /><figcaption>Linea eco-responsabile</figcaption></figure>
+        <figure class="card"><img src="assets/prodottipazzi.png" alt="Prodotti pazzi" /><figcaption>Televendita senza freni</figcaption></figure>
+        <figure class="card"><img src="assets/banchetto.png" alt="Banchetto" /><figcaption>Banchetto ufficiale</figcaption></figure>
+        <figure class="card"><img src="assets/bricolot-cartellone.png" alt="Cartellone BricoLot" /><figcaption>Cartellone grande apertura</figcaption></figure>
+        <figure class="card"><img src="assets/supporto-energia.png" alt="Supporto energia 777" /><figcaption>Supporto Energia 777</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="motors" class="section motors-section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Divisione automotive</p>
+          <h2>Litterio Motors</h2>
+        </div>
+        <button id="compareBtn" class="cta secondary">Confronta modelli</button>
+      </div>
+
+      <div class="motors-hero card">
+        <div class="motors-copy">
+          <h3>Dove il comfort incontra l’esagerazione.</h3>
+          <p>Le auto Litterio Motors nascono da una filosofia semplice: se una macchina può essere elegante, comoda e un po’ ridicola, allora deve esserlo fino in fondo.</p>
+          <ul class="feature-list">
+            <li>Modalità <strong>Vibra La Vita</strong></li>
+            <li>Interni 777 Black Lime</li>
+            <li>Sistema audio “Litterio Show”</li>
+            <li>Pacchetto comfort “Tazza del Successo”</li>
+          </ul>
+        </div>
+        <div class="motors-visual"><img src="assets/litterio-motors.png" alt="Litterio Motors" /></div>
+      </div>
+
+      <div id="carGrid" class="car-grid"></div>
+      <div id="comparePanel" class="compare-panel hidden"></div>
+    </section>
+
+    <section id="manifesto" class="section manifesto">
+      <div class="manifesto-copy">
+        <p class="eyebrow">Il nostro credo</p>
+        <h2>Manifesto BricoLot 777</h2>
+        <p>Crediamo che il web abbia bisogno di più ironia, più interazione e almeno un 37% in più di prodotti inutilmente spettacolari. Per questo abbiamo creato un universo che mescola televendita, design, auto immaginarie e oggetti che nessuno ha chiesto ma che tutti vogliono mostrare agli amici.</p>
+        <div class="manifesto-quotes">
+          <blockquote>“Quando la gravità ti mette alla prova... BricoLot ti solleva.”</blockquote>
+          <blockquote>“Vibra. Guida. Vivi.”</blockquote>
+          <blockquote>“Anche quello che non sapevi ti servisse.”</blockquote>
+        </div>
+      </div>
+      <div class="manifesto-side card">
+        <img src="assets/tazza-successo.png" alt="La tazza del successo" />
+        <div class="mini-copy">
+          <h3>Prodotto simbolo</h3>
+          <p><strong>La Tazza del Successo</strong> è l’icona del brand: semplice, elegante, profondamente sbagliata nel modo giusto.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Recensioni verificatissime</p>
+          <h2>Cosa dice la gente</h2>
+        </div>
+      </div>
+      <div id="testimonialSlider" class="testimonial-slider"></div>
+    </section>
+
+    <section id="faq" class="section faq">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Domande frequenti</p>
+          <h2>FAQ, ma con dignità relativa</h2>
+        </div>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>BricoLot esiste davvero?</summary>
+          <p>No, questo sito è una parodia interattiva creata per divertirsi. Però ammettilo: ci entreresti subito.</p>
+        </details>
+        <details>
+          <summary>La LM777 si può comprare?</summary>
+          <p>Solo nei sogni più belli e nei test drive immaginari con modalità turbo attiva.</p>
+        </details>
+        <details>
+          <summary>Il catalogo verrà ampliato?</summary>
+          <p>Sì. Un vero universo BricoLot non si ferma mai. Ogni idea assurda merita una scheda prodotto.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <strong>BricoLot 777</strong> — TUTTO PER TE, TUTTO PER CASA, TUTTO UN PO’ TROPPO.
+    </div>
+    <div>
+      <strong>Litterio Motors</strong> — LM777 / Calesse 777 / futuro discutibile.
+    </div>
+  </footer>
+
+  <dialog id="productModal" class="product-modal">
+    <button class="close-modal" id="closeModalBtn" aria-label="Chiudi">×</button>
+    <div id="modalContent"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
